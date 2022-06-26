@@ -14,3 +14,13 @@
 - [ ] level 13
 - [ ] level 14
 - [ ] hanger
+
+#vehicle progress
+- [X] Scout
+- [ ] Coursair
+- [ ] Intercepter
+- [ ] Valkery
+- [ ] Battle Cruiser
+- [ ] Observer
+- [X] Dragoon
+- [ ] Marine

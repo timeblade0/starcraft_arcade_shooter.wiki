@@ -2,10 +2,10 @@
 - [X] level 1
 - [X] level 2
 - [X] level 3
-- [ ] level 4
-- [ ] level 5
-- [ ] level 6
-- [ ] level 7
+- [X] level 4
+- [X] level 5
+- [X] level 6
+- [X] level 7
 - [ ] level 8
 - [ ] level 9
 - [ ] level 10

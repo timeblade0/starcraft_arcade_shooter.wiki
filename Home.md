@@ -1,4 +1,6 @@
-# Progress of Levels converted to GMS2
+# Converted to GMS2
+----------------------------------------------------------------------------
+# Progress of Levels 
 - [X] level 1
 - [X] level 2
 - [X] level 3
@@ -18,9 +20,6 @@
 # Vehicle Progress
 - [X] Scout
 - [ ] Coursair
-- [ ] Intercepter
-- [ ] Valkery
-- [ ] Battle Cruiser
 - [ ] Observer
 - [X] Dragoon
 - [ ] Marine

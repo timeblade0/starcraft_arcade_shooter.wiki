@@ -1,25 +1,8 @@
-# Converted to GMS2
-----------------------------------------------------------------------------
-# Progress of Levels 
-- [X] level 1
-- [X] level 2
-- [X] level 3
-- [X] level 4
-- [X] level 5
-- [X] level 6
-- [X] level 7
-- [ ] level 8
-- [ ] level 9
-- [ ] level 10
-- [ ] level 11
-- [ ] level 12
-- [ ] level 13
-- [ ] level 14
-- [ ] hanger
+# Level 1 - Adune
+![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level1.png)
 
-# Vehicle Progress
-- [X] Scout
-- [ ] Coursair
-- [ ] Observer
-- [X] Dragoon
-- [ ] Marine
+# Level 2 - Neptune
+![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level2.png)
+
+# Level 3 - Darkoth
+![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level3.png)

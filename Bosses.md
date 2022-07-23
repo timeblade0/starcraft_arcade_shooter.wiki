@@ -18,3 +18,6 @@
 
 # Level 7 - Mar Sara
 ![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level7.png)
+
+# Level 8 - Sol
+![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level8.png)

@@ -9,3 +9,9 @@
 
 # Level 4 - Asteroid Belt
 ![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level4.png)
+
+# Level 5 - Char 1
+![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level5.png)
+
+# Level 6 - Char 2
+![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level6.png)

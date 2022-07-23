@@ -15,3 +15,6 @@
 
 # Level 6 - Char 2
 ![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level6.png)
+
+# Level 7 - Mar Sara
+![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level7.png)

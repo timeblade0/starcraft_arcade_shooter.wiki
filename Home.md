@@ -26,4 +26,5 @@
 ![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level9.png)
 
 # Level 10 - Protoss2
-![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level10.png)
+![carrier_r](https://user-images.githubusercontent.com/16969832/183222830-80053758-7479-4f2d-8626-8177a329733f.png)
+

@@ -1,5 +1,3 @@
-# Bosses
-
 ## Level 1 - Zerg1
 ![](https://github.com/timeblade0/starcraft_arcade_shooter/blob/SCAS2-GMS2/images/level1.png)
 
